@@ -2,9 +2,8 @@
 
 **Author:** Zainab Ekramy  
 **Field:** Cybersecurity | Android Security | Technical Troubleshooting
-**Linkedin:** [Linkedin.com/in/zainab-ekramy](https://www.linkedin.com/in/zainab-ekramy
 
-)
+**Linkedin:** https://www.linkedin.com/in/zainab-ekramy
 ---
 
 ## 1. Introduction
